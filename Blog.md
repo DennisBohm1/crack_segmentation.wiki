@@ -1,3 +1,5 @@
+![Poster](https://i.imgur.com/MTOcAFS.png)
+
 In this blog, we will discuss the results of our reproduction of the paper titled:
 "Automated Pavement Crack Segmentation Using U-Net-Based Convolutional Neural Network" by S. Lau et al.
 
