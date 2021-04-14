@@ -4,7 +4,11 @@ In this blog, we will discuss the results of our reproduction of the paper title
 "Automated Pavement Crack Segmentation Using U-Net-Based Convolutional Neural Network" by S. Lau et al.
 
 # Process
-#TODO Explain the paper, how it works et cetera.
+In this section, we will briefly explain how the paper describes the workings of the neural network, obviously not going into further detail as that can be found in the [in the paper itself.](https://arxiv.org/abs/2001.01912). 
+
+In brief, crack image segmentation, or the detection of cracks in the pavement is deemed a hard task. This becomes easy to understand when one thinks about the conditions around an image. These include and are likely not limited to the angle of the image, lighting conditions, the material the pavement is made out of and more. The paper by S. Lau et al. proposes a new CNN based technique to ease the work required (such as feature engineering) and speed up the process in general. The CNN is based on a U-Net-based architecture, adapted from its initial task in the medical field to crack segmentation.
+
+**#DENNIS_TODO Explain the paper a bit more into detail, how it works et cetera.**
 
 # Implementation
 To start the process of reproducing this paper, we decided to adapt an existing repository: [Khanhha's Crack Segmentation Repository](https://github.com/khanhha/crack_segmentation). We have adapted the code of this repository to match the hyperparameters from the paper as much as possible. These hyperparameters include weight decay, epsilon (the added value to avoid a divide by zero in updating terms) and the learning rate. As the learning rate of this paper was not fixed, but rather adapted over the three layer-groups of the neural network, we decided to do a hyperparameter study with fixed learning rates using the following learning rates: 0.2, 0.1, 0.05, 0.02, 0.015, 0.01, 0.005 and 0.001. Due to Neural Networks having different values over multiple runs, that usually average out to the correct value, we decided to (due to our limited time and resources) run each of these learning parameters three times over both the Crack500 and the CFD datasets. 
@@ -20,7 +24,7 @@ Dice Loss:
 ![Dice Loss](https://i.gyazo.com/1dac76e79abe0655af1ff9e27d1a97fb.png)
 
 # Difficulties
-#TODO difficulties we've had?
+**#DENNIS_TODO difficulties we've had? (google vm cloud is kut, gpu niet werkend en shit, omzetten loss function (wel deels al besproken above), maybe more?)**
 
 # Results
 In the table below, we can see the results by S. Lau et al, due to us reproducing the paper using ResNet-101, we will only look at the entry of this row for the comparison with our reproduction.
