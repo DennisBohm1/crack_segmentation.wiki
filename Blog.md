@@ -1,0 +1,17 @@
+In this blog, we will discuss the results of our reproduction of the paper titled:
+"Automated Pavement Crack Segmentation Using U-Net-Based Convolutional Neural Network" by S. Lau et al.
+
+#TODO Process, that we use the same values as in the paper etc.
+#TODO difficulties we've had?
+
+In the table below, we can see the results by S. Lau et al, due to us reproducing the paper using ResNet-101, we will only look at the entry of this row for the comparison with our reproduction.
+![Paper Results](https://i.gyazo.com/0c91da93292e53d9ce7500010a533472.png)
+
+In the two figures below, we have plotted the results from our reproduction. We have run both the CFD and Crack500 dataset with eight different fixed learning rate values, compared to the adaptive learning rate of the paper itself. The three distinctly coloured lines show different model training values with the same input. 
+![Crack 500 values](https://i.gyazo.com/dd3b9c30154caeba5a8f57cc742533c3.png)
+![CFD values](https://i.gyazo.com/0df5f37ecd5814d175e0a96d558b49dc.png)
+
+When we compare our Dice values to the one of the paper itself, we can unfortunately not know whether the author used the lowest value from the CFD or Crack500 dataset in their results table.
+If we assume that this was from the Crack500 dataset (which is unlikely), then our lowest value is achieved with a learning rate of 0.001. We achieved a Dice mean of 0.6488 and a variance of 0.1969. Now we stated that it was unlikely that the Crack500 dataset was the one stated in the results table, this is because, after our many runs, we found out that the Crack500 dataset was way harder to accurately train compared to the CFD. Unfortunately, the paper only states that their learning rates across layers are scaled with ratios of 1/9:1/3:1, but no actual learning rate has been given. When we look again at our dice mean and variance in the figure above, we can see that with a decreasing learning rate, approaching 0, the mean of the loss is decreasing, whilst the variance is still a bit chaotic, yet slightly increasing if one were to approximate it with a curve.
+
+When we look at the values we got from the CFD dataset, the values in the results table from the paper are more realistic. Neglecting the LR runs of 0.02 and 0.001, which definitely look like either corrupt, something went wrong or these exact values of learning rates are causing issues, our lowest "stable" dice mean and variance was achieved with a learning rate of 0.002, with the lowest mean being 0.3372 and variance of 0.2038, which, just like the Crack500 dataset, the mean appears to be decreasing when the LR approaches 0 further, whilst the variance is a bit more chaotic and seems to increase.
