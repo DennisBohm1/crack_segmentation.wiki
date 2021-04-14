@@ -24,6 +24,8 @@ Dice Loss:
 
 # Results
 In the table below, we can see the results by S. Lau et al, due to us reproducing the paper using ResNet-101, we will only look at the entry of this row for the comparison with our reproduction.
+
+### Paper results
 ![Paper Results](https://i.gyazo.com/0c91da93292e53d9ce7500010a533472.png)
 
 In the two figures below, we have plotted the results from our reproduction. We have run both the CFD and Crack500 dataset with eight different fixed learning rate values, compared to the adaptive learning rate of the paper itself. The three distinctly coloured lines show different model training values with the same input. 
