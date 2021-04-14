@@ -27,7 +27,11 @@ In the table below, we can see the results by S. Lau et al, due to us reproducin
 ![Paper Results](https://i.gyazo.com/0c91da93292e53d9ce7500010a533472.png)
 
 In the two figures below, we have plotted the results from our reproduction. We have run both the CFD and Crack500 dataset with eight different fixed learning rate values, compared to the adaptive learning rate of the paper itself. The three distinctly coloured lines show different model training values with the same input. 
+
+### Crack 500 results
 ![Crack 500 values](https://i.gyazo.com/dd3b9c30154caeba5a8f57cc742533c3.png)
+
+### CFD results
 ![CFD values](https://i.gyazo.com/0df5f37ecd5814d175e0a96d558b49dc.png)
 
 When we compare our Dice values to the one of the paper itself, we can unfortunately not know whether the author used the lowest value from the CFD or Crack500 dataset in their results table.
