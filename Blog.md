@@ -9,6 +9,14 @@ To start the process of reproducing this paper, we decided to adapt an existing 
 
 There was only one hyperparameter we did not change, which was the epochs. The paper states "We train the second and third layer-groups normally for 15 epochs" and "We continue the training from the first stage for an additional 30 epochs", meaning their entire network was split up into 3 parts, each being trained for different epochs. This was mostly done due to their implementation of different learning rates per layer. We decided to just fix this amount of epochs as we were running a fixed learning rate, however, we did not use 15 nor 30, but 10 epochs instead. This was purely decided due to the fact that our first test run took around 2-3 hours for 10 epochs, and we would not have been able to properly test multiple learning rates three times within our time frame.
 
+Last but not least, we adapted the loss function of the code in this repository, as it did not yet use the Dice loss function, but the BCE with Logits loss instead.
+
+$$\ell(x, y) = L = \{l_1,\dots,l_N\}^\top, \quad
+        l_n = - w_n \left[ y_n \cdot \log \sigma(x_n)
+        + (1 - y_n) \cdot \log (1 - \sigma(x_n)) \right]$$
+$$\text{loss}(x, class) = 1 - \text{Dice}(x, class)$$
+$$\text{Dice}(x, class) = \frac{2 |X| \cap |Y|}{|X| + |Y|}$$
+
 #TODO difficulties we've had?
 
 In the table below, we can see the results by S. Lau et al, due to us reproducing the paper using ResNet-101, we will only look at the entry of this row for the comparison with our reproduction.
