@@ -11,11 +11,15 @@ There was only one hyperparameter we did not change, which was the epochs. The p
 
 Last but not least, we adapted the loss function of the code in this repository, as it did not yet use the Dice loss function, but the BCE with Logits loss instead.
 
+![f1]
+
 $$\ell(x, y) = L = \{l_1,\dots,l_N\}^\top, \quad
         l_n = - w_n \left[ y_n \cdot \log \sigma(x_n)
         + (1 - y_n) \cdot \log (1 - \sigma(x_n)) \right]$$
 $$\text{loss}(x, class) = 1 - \text{Dice}(x, class)$$
 $$\text{Dice}(x, class) = \frac{2 |X| \cap |Y|}{|X| + |Y|}$$
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 
 #TODO difficulties we've had?
 
