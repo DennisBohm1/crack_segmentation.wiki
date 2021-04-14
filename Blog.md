@@ -3,8 +3,10 @@
 In this blog, we will discuss the results of our reproduction of the paper titled:
 "Automated Pavement Crack Segmentation Using U-Net-Based Convolutional Neural Network" by S. Lau et al.
 
+# Process
 #TODO Explain the paper, how it works et cetera.
 
+# Implementation
 To start the process of reproducing this paper, we decided to adapt an existing repository: [Khanhha's Crack Segmentation Repository](https://github.com/khanhha/crack_segmentation). We have adapted the code of this repository to match the hyperparameters from the paper as much as possible. These hyperparameters include weight decay, epsilon (the added value to avoid a divide by zero in updating terms) and the learning rate. As the learning rate of this paper was not fixed, but rather adapted over the three layer-groups of the neural network, we decided to do a hyperparameter study with fixed learning rates using the following learning rates: 0.2, 0.1, 0.05, 0.02, 0.015, 0.01, 0.005 and 0.001. Due to Neural Networks having different values over multiple runs, that usually average out to the correct value, we decided to (due to our limited time and resources) run each of these learning parameters three times over both the Crack500 and the CFD datasets. 
 
 There was only one hyperparameter we did not change, which was the epochs. The paper states "We train the second and third layer-groups normally for 15 epochs" and "We continue the training from the first stage for an additional 30 epochs", meaning their entire network was split up into 3 parts, each being trained for different epochs. This was mostly done due to their implementation of different learning rates per layer. We decided to just fix this amount of epochs as we were running a fixed learning rate, however, we did not use 15 nor 30, but 10 epochs instead. This was purely decided due to the fact that our first test run took around 2-3 hours for 10 epochs, and we would not have been able to properly test multiple learning rates three times within our time frame.
@@ -17,8 +19,10 @@ BCE with Logits Loss:
 Dice Loss:
 ![Dice Loss](https://i.gyazo.com/1dac76e79abe0655af1ff9e27d1a97fb.png)
 
+# Difficulties
 #TODO difficulties we've had?
 
+# Results
 In the table below, we can see the results by S. Lau et al, due to us reproducing the paper using ResNet-101, we will only look at the entry of this row for the comparison with our reproduction.
 ![Paper Results](https://i.gyazo.com/0c91da93292e53d9ce7500010a533472.png)
 
