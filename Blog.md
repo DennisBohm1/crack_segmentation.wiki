@@ -13,6 +13,13 @@ Some examples of the variety of pavement will be shown on the left, accompanied 
 ![Crack 1](https://i.gyazo.com/6494b5d89d8b3db778446e9bdba6e4a7.png)
 ![Crack 2](https://i.gyazo.com/25877307ea4e36f1b824859eefc8950b.png)
 ![Crack 3](https://i.gyazo.com/5e76139c37f65b269e00203d3aa931a4.png)
+![Crack 4](https://i.gyazo.com/6c06e5b8a8df606099a16e627e4badf5.png)
+
+Looking at these images from top to bottom, they can be described as:
+- A regular picture, taken top-down of pavement
+- A picture of a street at an angle
+- A top-down picture of pavement, partially obscured by nature
+- A regular picture, taken of the side of a wall, with a distinctly different color
 
 **#DENNIS_TODO Explain the paper a bit more into detail, how it works et cetera.**
 
