@@ -8,6 +8,12 @@ In this section, we will briefly explain how the paper describes the workings of
 
 In brief, crack image segmentation, or the detection of cracks in the pavement is deemed a hard task. This becomes easy to understand when one thinks about the conditions around an image. These include and are likely not limited to the angle of the image, lighting conditions, the material the pavement is made out of and more. The paper by S. Lau et al. proposes a new CNN based technique to ease the work required (such as feature engineering) and speed up the process in general. The CNN is based on a U-Net-based architecture, adapted from its initial task in the medical field to crack segmentation.
 
+Some examples of the variety of pavement will be shown on the left, accompanied with the cracks themselves as identified by the network in the middle, and an overlay of the two on the right.
+
+![Crack 1](https://i.gyazo.com/6494b5d89d8b3db778446e9bdba6e4a7.png)
+![Crack 2](https://i.gyazo.com/25877307ea4e36f1b824859eefc8950b.png)
+![Crack 3](https://i.gyazo.com/5e76139c37f65b269e00203d3aa931a4.png)
+
 **#DENNIS_TODO Explain the paper a bit more into detail, how it works et cetera.**
 
 # Implementation
