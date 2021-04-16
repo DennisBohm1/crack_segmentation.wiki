@@ -21,6 +21,8 @@ Looking at these images from top to bottom, they can be described as:
 - A top-down picture of pavement, partially obscured by nature
 - A regular picture, taken of the side of a wall, with a distinctly different color
 
+The network architecture that is used in the paper is as said a U-Net-based architecture with a ResNet-34 encoder. This encoder starts off with a convolutional layer, having a 7x7 kernel size and stride of 2. After this convolutional layer there is a batch normalisation (BN) layer, which is followed by a rectified linear unit (ReLU) and a max-pooling layer which is configured to have a stride of 2 as well. The next layer is on its turn connected to repeated residual blocks which also consist of convolutional, BN and ReLU layers. The decoder is made of repeating upsampling blocks that consist of a BN layer, ReLu layer and transpose convolution layer (2x2 kernel and stride 2) respectively, doubling the spatial resolutions of the output activations and halving the number of channels. Between the BN and transpose convolutional layer there is a so-called concurrent spatial ands channel squeeze and excitation module added. [[1]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9121269)
+
 **#DENNIS_TODO Explain the paper a bit more into detail, how it works et cetera.**
 
 # Implementation
