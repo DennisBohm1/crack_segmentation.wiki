@@ -1,3 +1,7 @@
+Written by:
+Thijmen Langendam, 4592646, T.S.L.Langendam@student.tudelft.nl
+Dennis Böhm, 4689305, D.Bohm@student.tudelft.nl
+
 ![Poster](https://i.imgur.com/MTOcAFS.png)
 
 In this blog, we will discuss the results of our reproduction of the paper titled:
